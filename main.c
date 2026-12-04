@@ -68,7 +68,7 @@ Lista *Excluir(Lista *l, int chave){
         if (aux->chave == chave){
 
             l = aux->prox;
-            free(aux);
+            free(aux); return l;
         }
         while (aux && aux->chave != chave){
 
